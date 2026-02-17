@@ -16,6 +16,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>stock</module>
+        <module>init</module>
     </modules>
 
     <properties>
