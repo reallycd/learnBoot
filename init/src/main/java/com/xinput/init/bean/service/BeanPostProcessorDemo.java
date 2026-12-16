@@ -59,7 +59,7 @@ public class BeanPostProcessorDemo implements BeanPostProcessor {
     private void doInit() {
         System.out.println("=== InitProcessor 开始初始化基础组件 ===");
         try {
-            Thread.sleep(5000);
+            Thread.sleep(100);
         } catch (Exception e) {
             e.printStackTrace();
         }
