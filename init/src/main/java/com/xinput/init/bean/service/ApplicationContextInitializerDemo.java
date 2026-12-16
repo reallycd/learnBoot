@@ -12,6 +12,9 @@ import org.springframework.stereotype.Component;
 @Component
 @Order(Ordered.HIGHEST_PRECEDENCE)
 public class ApplicationContextInitializerDemo implements ApplicationContextInitializer<ConfigurableApplicationContext> {
+    public ApplicationContextInitializerDemo() {
+        System.out.println("ApplicationContextInitializerDemo 构造函数执行");
+    }
     @Override
     public void initialize(ConfigurableApplicationContext applicationContext) {
         System.out.println("ApplicationContextInitializerDemo initialize 执行");

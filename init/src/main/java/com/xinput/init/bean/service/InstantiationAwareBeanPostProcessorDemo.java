@@ -18,6 +18,10 @@ public class InstantiationAwareBeanPostProcessorDemo implements InstantiationAwa
             System.out.println("InstantiationAwareBeanPostProcessorDemo postProcessBeforeInstantiation 执行：" + beanName);
             doInit();
         }
+       // if (beanName.codePointCount(0, 5) == 5) {
+            System.out.println("@iii__：" + beanName);
+        
+        //System.out.println("InstantiationAwareBeanPostProcessorDemo postProcessBeforeInstantiation 执行：" + beanName);
         return null;
     }
 
@@ -25,7 +29,7 @@ public class InstantiationAwareBeanPostProcessorDemo implements InstantiationAwa
     private void doInit() {
         System.out.println("=== InstantiationAwareBeanPostProcessorDemo 开始初始化基础组件 ===");
         try {
-            Thread.sleep(5000);
+            Thread.sleep(100);
         } catch (Exception e) {
             e.printStackTrace();
         }
